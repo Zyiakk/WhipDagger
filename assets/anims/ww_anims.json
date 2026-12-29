@@ -1,0 +1,548 @@
+{
+ "generated_by": "tools/blender/ww_anim_data.py (run by tools/blender/ww_anims.py)",
+ "fps": 30,
+ "skeleton": "/Game/Project/Character/Jodi/Body/Female_Skeleton",
+ "slot": "UpperBody",
+ "sequences": {
+  "Lash": {
+   "asset": "WW_Lash",
+   "fbx": "WW_Lash.fbx",
+   "title": "overhead lash, crack in front",
+   "length": 0.9,
+   "frames": 28,
+   "strike": 0.3,
+   "crack": 0.48,
+   "curves": {
+    "No Montage": [
+     [
+      0,
+      1.0,
+      "constant"
+     ],
+     [
+      0.73,
+      0.0,
+      "constant"
+     ]
+    ],
+    "Uninterruptible While Attack": [
+     [
+      0,
+      1.0,
+      "constant"
+     ],
+     [
+      0.63,
+      0.0,
+      "constant"
+     ]
+    ],
+    "No Dodge": [
+     [
+      0,
+      1.0,
+      "constant"
+     ],
+     [
+      0.53,
+      0.0,
+      "constant"
+     ]
+    ],
+    "StopAniWhileMoving": [
+     [
+      0,
+      0.0,
+      "constant"
+     ],
+     [
+      0.78,
+      1.0,
+      "constant"
+     ]
+    ],
+    "Rotation Speed": [
+     [
+      0,
+      600.0
+     ],
+     [
+      0.35,
+      600.0
+     ],
+     [
+      0.48,
+      0.0
+     ]
+    ],
+    "Aimming Style": [
+     [
+      0,
+      2.0
+     ],
+     [
+      0.48,
+      2.0
+     ],
+     [
+      0.58,
+      1.0
+     ]
+    ],
+    "Root Move Forward Speed": [
+     [
+      0,
+      0.0
+     ],
+     [
+      0.9,
+      0.0
+     ]
+    ],
+    "Face_Fright": [
+     [
+      0,
+      0.5
+     ],
+     [
+      0.68,
+      0.5
+     ],
+     [
+      0.88,
+      0.2
+     ]
+    ],
+    "Face_Sufferring01": [
+     [
+      0,
+      0.5
+     ],
+     [
+      0.68,
+      0.5
+     ],
+     [
+      0.88,
+      0.1
+     ]
+    ]
+   },
+   "sequence_notifies": [
+    {
+     "time": 0.34,
+     "class": "/Game/Project/Classes/Notify/Voice_Notify",
+     "values": {
+      "Voice Name": "Grunt"
+     },
+     "track": 1
+    }
+   ]
+  },
+  "LashCrouch": {
+   "asset": "WW_LashCrouch",
+   "fbx": "WW_LashCrouch.fbx",
+   "title": "the lash crouched",
+   "length": 0.9,
+   "frames": 28,
+   "strike": 0.3,
+   "crack": 0.48,
+   "curves": {
+    "No Montage": [
+     [
+      0,
+      1.0,
+      "constant"
+     ],
+     [
+      0.73,
+      0.0,
+      "constant"
+     ]
+    ],
+    "Uninterruptible While Attack": [
+     [
+      0,
+      1.0,
+      "constant"
+     ],
+     [
+      0.63,
+      0.0,
+      "constant"
+     ]
+    ],
+    "No Dodge": [
+     [
+      0,
+      1.0,
+      "constant"
+     ],
+     [
+      0.53,
+      0.0,
+      "constant"
+     ]
+    ],
+    "StopAniWhileMoving": [
+     [
+      0,
+      0.0,
+      "constant"
+     ],
+     [
+      0.78,
+      1.0,
+      "constant"
+     ]
+    ],
+    "Rotation Speed": [
+     [
+      0,
+      600.0
+     ],
+     [
+      0.35,
+      600.0
+     ],
+     [
+      0.48,
+      0.0
+     ]
+    ],
+    "Aimming Style": [
+     [
+      0,
+      2.0
+     ],
+     [
+      0.48,
+      2.0
+     ],
+     [
+      0.58,
+      1.0
+     ]
+    ],
+    "Root Move Forward Speed": [
+     [
+      0,
+      0.0
+     ],
+     [
+      0.9,
+      0.0
+     ]
+    ],
+    "Face_Fright": [
+     [
+      0,
+      0.5
+     ],
+     [
+      0.68,
+      0.5
+     ],
+     [
+      0.88,
+      0.2
+     ]
+    ],
+    "Face_Sufferring01": [
+     [
+      0,
+      0.5
+     ],
+     [
+      0.68,
+      0.5
+     ],
+     [
+      0.88,
+      0.1
+     ]
+    ]
+   },
+   "sequence_notifies": [
+    {
+     "time": 0.34,
+     "class": "/Game/Project/Classes/Notify/Voice_Notify",
+     "values": {
+      "Voice Name": "Grunt"
+     },
+     "track": 1
+    }
+   ]
+  },
+  "Throw": {
+   "asset": "WW_Throw",
+   "fbx": "WW_Throw.fbx",
+   "title": "flat throw at the neck, the arm stays out",
+   "length": 0.8,
+   "frames": 25,
+   "strike": 0.3,
+   "crack": 0.48,
+   "curves": {
+    "No Montage": [
+     [
+      0,
+      1.0,
+      "constant"
+     ],
+     [
+      0.7,
+      0.0,
+      "constant"
+     ]
+    ],
+    "Uninterruptible While Attack": [
+     [
+      0,
+      1.0,
+      "constant"
+     ],
+     [
+      0.63,
+      0.0,
+      "constant"
+     ]
+    ],
+    "No Dodge": [
+     [
+      0,
+      1.0,
+      "constant"
+     ],
+     [
+      0.53,
+      0.0,
+      "constant"
+     ]
+    ],
+    "StopAniWhileMoving": [
+     [
+      0,
+      0.0,
+      "constant"
+     ],
+     [
+      0.75,
+      1.0,
+      "constant"
+     ]
+    ],
+    "Rotation Speed": [
+     [
+      0,
+      600.0
+     ],
+     [
+      0.35,
+      600.0
+     ],
+     [
+      0.48,
+      0.0
+     ]
+    ],
+    "Aimming Style": [
+     [
+      0,
+      2.0
+     ],
+     [
+      0.48,
+      2.0
+     ],
+     [
+      0.58,
+      1.0
+     ]
+    ],
+    "Root Move Forward Speed": [
+     [
+      0,
+      0.0
+     ],
+     [
+      0.8,
+      0.0
+     ]
+    ],
+    "Face_Fright": [
+     [
+      0,
+      0.5
+     ],
+     [
+      0.68,
+      0.5
+     ],
+     [
+      0.8,
+      0.2
+     ]
+    ],
+    "Face_Sufferring01": [
+     [
+      0,
+      0.5
+     ],
+     [
+      0.68,
+      0.5
+     ],
+     [
+      0.8,
+      0.1
+     ]
+    ]
+   },
+   "sequence_notifies": [
+    {
+     "time": 0.34,
+     "class": "/Game/Project/Classes/Notify/Voice_Notify",
+     "values": {
+      "Voice Name": "Grunt"
+     },
+     "track": 1
+    }
+   ]
+  },
+  "Yank": {
+   "asset": "WW_Yank",
+   "fbx": "WW_Yank.fbx",
+   "title": "the yank: both hands pull the cord back",
+   "length": 0.6,
+   "frames": 19,
+   "strike": 0.0,
+   "crack": 0.12,
+   "curves": {
+    "No Montage": [
+     [
+      0,
+      1.0,
+      "constant"
+     ],
+     [
+      0.37,
+      0.0,
+      "constant"
+     ]
+    ],
+    "Uninterruptible While Attack": [
+     [
+      0,
+      1.0,
+      "constant"
+     ],
+     [
+      0.27,
+      0.0,
+      "constant"
+     ]
+    ],
+    "No Dodge": [
+     [
+      0,
+      1.0,
+      "constant"
+     ],
+     [
+      0.17,
+      0.0,
+      "constant"
+     ]
+    ],
+    "StopAniWhileMoving": [
+     [
+      0,
+      0.0,
+      "constant"
+     ],
+     [
+      0.42,
+      1.0,
+      "constant"
+     ]
+    ],
+    "Rotation Speed": [
+     [
+      0,
+      600.0
+     ],
+     [
+      0.05,
+      600.0
+     ],
+     [
+      0.12,
+      0.0
+     ]
+    ],
+    "Aimming Style": [
+     [
+      0,
+      2.0
+     ],
+     [
+      0.12,
+      2.0
+     ],
+     [
+      0.22,
+      1.0
+     ]
+    ],
+    "Root Move Forward Speed": [
+     [
+      0,
+      0.0
+     ],
+     [
+      0.6,
+      0.0
+     ]
+    ],
+    "Face_Fright": [
+     [
+      0,
+      0.5
+     ],
+     [
+      0.32,
+      0.5
+     ],
+     [
+      0.52,
+      0.2
+     ]
+    ],
+    "Face_Sufferring01": [
+     [
+      0,
+      0.5
+     ],
+     [
+      0.32,
+      0.5
+     ],
+     [
+      0.52,
+      0.1
+     ]
+    ]
+   },
+   "sequence_notifies": [
+    {
+     "time": 0.04,
+     "class": "/Game/Project/Classes/Notify/Voice_Notify",
+     "values": {
+      "Voice Name": "Grunt"
+     },
+     "track": 1
+    }
+   ]
+  }
+ }
+}
